@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(83, 83, 178) ;
+}
+button{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 60px;
+
+}
+.all1{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    margin-top: 250px;
+}
+#count{
+ margin-left:80px;
+}
